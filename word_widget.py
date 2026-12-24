@@ -4,7 +4,6 @@ from html import escape
 from pathlib import PurePosixPath
 from urllib.parse import quote, urlsplit
 
-
 def _text(value):
     return escape(str(value) if value is not None else "", quote=True)
 
