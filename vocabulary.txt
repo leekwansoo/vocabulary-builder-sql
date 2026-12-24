@@ -1,0 +1,409 @@
+Earth | The planet where we live | Earth is the third planet from the sun. |  | geography | 2
+Continent | Very large area of land | Asia is the largest continent in the world. |  | geography | 3
+Ocean | Very large area of salt water | The Atlantic Ocean separates Europe and America. |  | geography | 4
+Country | Area with its own government | Canada is a country in North America. |  | geography | 5
+City | Large town where many people live | London is the capital city of England. |  | geography | 6
+River | Large stream of water | The Amazon River flows through South America. |  | geography | 7
+Mountain | Very high area of land | Mount Everest is the highest mountain on Earth. |  | geography | 8
+Desert | Very dry area with little water | The Sahara Desert covers much of North Africa. |  | geography | 9
+Forest | Large area covered with trees | The rainforest is home to many animal species. |  | geography | 10
+Island | Piece of land surrounded by water | Japan is an island nation in the Pacific Ocean. |  | geography | 11
+Lake | Large area of water surrounded by land | We went fishing at the beautiful mountain lake. |  | geography | 12
+Climate | Usual weather in a place | The tropical climate is hot and humid year-round. |  | geography | 13
+Population | Number of people living in a place | The city's population has grown rapidly in recent years. |  | geography | 14
+Capital | Most important city in a country | Paris is the capital of France. |  | geography | 15
+Border | Line separating two countries | Show your passport when crossing the border. |  | geography | 16
+Coast | Land next to the sea | The west coast has beautiful beaches and cliffs. |  | geography | 17
+Valley | Low area between hills or mountains | The green valley was perfect for farming. |  | geography | 18
+North | Direction toward the top of maps | Canada is north of the United States. |  | geography | 19
+South | Direction toward the bottom of maps | We drove south for our winter vacation. |  | geography | 20
+Earth | The planet where we live | Earth is the third planet from the sun. |  | geography | 22
+Continent | Very large area of land | Asia is the largest continent in the world. |  | geography | 23
+Country | Area with its own government | Canada is a country in North America. |  | geography | 25
+City | Large town where many people live | London is the capital city of England. |  | geography | 26
+River | Large stream of water | The Amazon River flows through South America. |  | geography | 27
+Mountain | Very high area of land | Mount Everest is the highest mountain on Earth. |  | geography | 28
+Desert | Very dry area with little water | The Sahara Desert covers much of North Africa. |  | geography | 29
+Forest | Large area covered with trees | The rainforest is home to many animal species. |  | geography | 30
+Island | Piece of land surrounded by water | Japan is an island nation in the Pacific Ocean. |  | geography | 31
+Lake | Large area of water surrounded by land | We went fishing at the beautiful mountain lake. |  | geography | 32
+Climate | Usual weather in a place | The tropical climate is hot and humid year-round. |  | geography | 33
+Population | Number of people living in a place | The city's population has grown rapidly in recent years. |  | geography | 34
+Capital | Most important city in a country | Paris is the capital of France. |  | geography | 35
+Border | Line separating two countries | Show your passport when crossing the border. |  | geography | 36
+Coast | Land next to the sea | The west coast has beautiful beaches and cliffs. |  | geography | 37
+Valley | Low area between hills or mountains | The green valley was perfect for farming. |  | geography | 38
+North | Direction toward the top of maps | Canada is north of the United States. |  | geography | 39
+South | Direction toward the bottom of maps | We drove south for our winter vacation. |  | geography | 40
+Story | Description of events, real or imaginary | Grandma told us an interesting story about her childhood. |  | literature | 1
+Author | Person who writes books or stories | The author signed copies of her new book. |  | literature | 3
+Character | Person in a story or play | Harry Potter is the main character in the series. |  | literature | 4
+Hero | Main good character in a story | The hero saved the village from danger. |  | literature | 5
+Adventure | Exciting and dangerous experience | The book describes an adventure in the jungle. |  | literature | 6
+Mystery | Something that is difficult to understand | The detective solved the mystery of the missing jewels. |  | literature | 7
+Fiction | Stories that are made up, not real | I enjoy reading fiction more than factual books. |  | literature | 8
+Poetry | Writing that expresses feelings in verse | She writes beautiful poetry about nature. |  | literature | 9
+Novel | Long story book | This novel took me two weeks to finish reading. |  | literature | 10
+Drama | Play performed in theater | The school is performing a drama next month. |  | literature | 11
+Comedy | Funny play or story | We watched a comedy that made everyone laugh. |  | literature | 12
+Poem | Piece of writing in verse | She recited a poem about friendship. |  | literature | 13
+Reading | Activity of looking at and understanding words | Reading books improves your vocabulary. |  | literature | 14
+Writing | Activity of creating text | Good writing takes practice and patience. |  | literature | 15
+Language | System of communication using words | English is spoken as a second language worldwide. |  | literature | 16
+Word | Single unit of language | Learn a new word every day to improve your English. |  | literature | 17
+Sentence | Group of words expressing a complete thought | Write a sentence using your new vocabulary word. |  | literature | 18
+Page | One side of a sheet in a book | Turn to page 50 to continue the story. |  | literature | 19
+Chapter | Section of a book | Each chapter in this book tells a different story. |  | literature | 20
+Story | Description of events, real or imaginary | Grandma told us an interesting story about her childhood. |  | literature | 21
+Author | Person who writes books or stories | The author signed copies of her new book. |  | literature | 23
+Character | Person in a story or play | Harry Potter is the main character in the series. |  | literature | 24
+Hero | Main good character in a story | The hero saved the village from danger. |  | literature | 25
+Adventure | Exciting and dangerous experience | The book describes an adventure in the jungle. |  | literature | 26
+Mystery | Something that is difficult to understand | The detective solved the mystery of the missing jewels. |  | literature | 27
+Fiction | Stories that are made up, not real | I enjoy reading fiction more than factual books. |  | literature | 28
+Poetry | Writing that expresses feelings in verse | She writes beautiful poetry about nature. |  | literature | 29
+Novel | Long story book | This novel took me two weeks to finish reading. |  | literature | 30
+Drama | Play performed in theater | The school is performing a drama next month. |  | literature | 31
+Comedy | Funny play or story | We watched a comedy that made everyone laugh. |  | literature | 32
+Poem | Piece of writing in verse | She recited a poem about friendship. |  | literature | 33
+Reading | Activity of looking at and understanding words | Reading books improves your vocabulary. |  | literature | 34
+Writing | Activity of creating text | Good writing takes practice and patience. |  | literature | 35
+Language | System of communication using words | English is spoken as a second language worldwide. |  | literature | 36
+Word | Single unit of language | Learn a new word every day to improve your English. |  | literature | 37
+Sentence | Group of words expressing a complete thought | Write a sentence using your new vocabulary word. |  | literature | 38
+Page | One side of a sheet in a book | Turn to page 50 to continue the story. |  | literature | 39
+Chapter | Section of a book | Each chapter in this book tells a different story. |  | literature | 40
+Stockholm | Capital city of Sweden | I like to visit Stockholm Next Spring |  | general | 1
+Important | Having great significance or value | It's important to study every day for better results. | None | general | 2
+Beautiful | Pleasing to look at; attractive | My granddaughter is very beautiful and attractive. | video/20231115_분당탄천_아린이.mp4 | general | 3
+Friendly | Kind and pleasant to others | The teacher was very friendly to all new students. | None | general | 4
+Helpful | Giving or ready to give help | My neighbor is always helpful when I need assistance. | None | general | 5
+Creative | Having the ability to make new things | She is very creative with her art projects. | None | general | 6
+Careful | Taking care to avoid danger or mistakes | Be careful when crossing the busy street. | None | general | 7
+Popular | Liked by many people | Pizza is a popular food choice among teenagers. | None | general | 8
+Modern | Relating to the present time | The modern technology makes our lives easier. | None | general | 9
+Simple | Easy to understand or do | This recipe is simple and quick to make. | None | general | 10
+Natural | Existing in nature, not made by humans | I prefer natural foods over processed ones. | None | general | 11
+Special | Better or more important than usual | Today is a special day for our family. | None | general | 12
+Perfect | Having no mistakes or faults | The weather is perfect for a picnic today. | None | general | 13
+Honest | Telling the truth; not lying | An honest person always tells the truth. | None | general | 14
+Generous | Willing to give more than necessary | My grandfather was generous with his time and money. | None | general | 15
+Patient | Able to wait calmly | Good teachers are patient with slow learners. | None | general | 16
+Confident | Feeling sure about your abilities | She felt confident about passing the exam. | None | general | 17
+Curious | Wanting to know or learn about things | Children are naturally curious about the world. | None | general | 18
+Organized | Arranged in a neat and logical way | Keep your desk organized for better productivity. | None | general | 19
+Relaxed | Free from tension and anxiety | I feel relaxed when I listen to music. | None | general | 20
+Successful | Achieving desired results | Hard work leads to successful outcomes. | None | general | 21
+SUWON city | one of the large industrial city where Samsung Electronics and other Samsung affilates are located | Suwon City has more than a million population | None | general | 22
+탄천 | 분당을 가로 지르는 아름다운 개천 | 분당 탄천 어느 비온날 다음 풍경 | media/20240726_분당탄천비온후.mp4 | general | 23
+서빙고 신동아 아파트 | 용산구 서빙고동 한강변에 있는 1100 가구의 대단위 아파트 지구 | 우리 가족은 신동아 아파트에 살아요 | media/서빙고신동아아파트조감도.jpg | general | 24
+Important | Having great significance or value | It's important to study every day for better results. | None | general | 25
+Beautiful | Pleasing to look at; attractive | My granddaughter is very beautiful and attractive. | video/20231115_분당탄천_아린이.mp4 | general | 26
+Friendly | Kind and pleasant to others | The teacher was very friendly to all new students. | None | general | 27
+Helpful | Giving or ready to give help | My neighbor is always helpful when I need assistance. | None | general | 28
+Creative | Having the ability to make new things | She is very creative with her art projects. | None | general | 29
+Careful | Taking care to avoid danger or mistakes | Be careful when crossing the busy street. | None | general | 30
+Popular | Liked by many people | Pizza is a popular food choice among teenagers. | None | general | 31
+Modern | Relating to the present time | The modern technology makes our lives easier. | None | general | 32
+Simple | Easy to understand or do | This recipe is simple and quick to make. | None | general | 33
+Natural | Existing in nature, not made by humans | I prefer natural foods over processed ones. | None | general | 34
+Special | Better or more important than usual | Today is a special day for our family. | None | general | 35
+Perfect | Having no mistakes or faults | The weather is perfect for a picnic today. | None | general | 36
+Honest | Telling the truth; not lying | An honest person always tells the truth. | None | general | 37
+Generous | Willing to give more than necessary | My grandfather was generous with his time and money. | None | general | 38
+Patient | Able to wait calmly | Good teachers are patient with slow learners. | None | general | 39
+Confident | Feeling sure about your abilities | She felt confident about passing the exam. | None | general | 40
+Curious | Wanting to know or learn about things | Children are naturally curious about the world. | None | general | 41
+Organized | Arranged in a neat and logical way | Keep your desk organized for better productivity. | None | general | 42
+Relaxed | Free from tension and anxiety | I feel relaxed when I listen to music. | None | general | 43
+Successful | Achieving desired results | Hard work leads to successful outcomes. | None | general | 44
+SUWON city | one of the large industrial city where Samsung Electronics and other Samsung affilates are located | Suwon City has more than a million population | None | general | 45
+탄천 | 분당을 가로 지르는 아름다운 개천 | 분당 탄천 어느 비온날 다음 풍경 | media/20240726_분당탄천비온후.mp4 | general | 46
+서빙고 신동아 아파트 | 용산구 서빙고동 한강변에 있는 1100 가구의 대단위 아파트 지구 | 우리 가족은 신동아 아파트에 살아요 | media/서빙고신동아아파트조감도.jpg | general | 47
+Work | Activity done to earn money | I work at a local restaurant on weekends. | None | general | 48
+Job | Regular paid employment | She found a good job at the bank. | None | general | 49
+Money | Coins and notes used to buy things | Save your money for something special. | None | general | 50
+Business | Activity of buying and selling | My uncle owns a small business in town. | None | general | 51
+Company | Organization that sells goods or services | The company employs over 100 people. | None | general | 52
+Customer | Person who buys goods or services | Good customer service is very important. | None | general | 53
+Product | Something made to be sold | This product is very popular with young people. | None | general | 54
+Service | Work done to help customers | The hotel provides excellent room service. | None | general | 55
+Price | Amount of money something costs | The price of gas has increased this month. | None | general | 56
+Sale | Act of selling something | The store is having a big sale this weekend. | None | general | 57
+Profit | Money gained from business | The company made a good profit last year. | None | general | 58
+Market | Place where things are bought and sold | We buy fresh vegetables at the local market. | None | general | 59
+Office | Place where business work is done | My office is on the third floor of the building. | None | general | 60
+Manager | Person who controls a business or team | The manager held a meeting with all employees. | None | general | 61
+Employee | Person who works for a company | Every employee received a bonus this Christmas. | None | general | 62
+Meeting | Gathering of people to discuss business | We have a team meeting every Monday morning. | None | general | 63
+Contract | Legal agreement between people or companies | Read the contract carefully before signing it. | None | general | 64
+Investment | Money put into something to make profit | Real estate can be a good investment. | None | general | 65
+Budget | Plan for spending money | Make a monthly budget to control your expenses. | None | general | 66
+Success | Achievement of desired goals | Hard work and dedication lead to success. | None | general | 67
+Work | Activity done to earn money | I work at a local restaurant on weekends. | None | general | 68
+Job | Regular paid employment | She found a good job at the bank. | None | general | 69
+Money | Coins and notes used to buy things | Save your money for something special. | None | general | 70
+Business | Activity of buying and selling | My uncle owns a small business in town. | None | general | 71
+Company | Organization that sells goods or services | The company employs over 100 people. | None | general | 72
+Customer | Person who buys goods or services | Good customer service is very important. | None | general | 73
+Product | Something made to be sold | This product is very popular with young people. | None | general | 74
+Service | Work done to help customers | The hotel provides excellent room service. | None | general | 75
+Price | Amount of money something costs | The price of gas has increased this month. | None | general | 76
+Sale | Act of selling something | The store is having a big sale this weekend. | None | general | 77
+Profit | Money gained from business | The company made a good profit last year. | None | general | 78
+Market | Place where things are bought and sold | We buy fresh vegetables at the local market. | None | general | 79
+Office | Place where business work is done | My office is on the third floor of the building. | None | general | 80
+Manager | Person who controls a business or team | The manager held a meeting with all employees. | None | general | 81
+Employee | Person who works for a company | Every employee received a bonus this Christmas. | None | general | 82
+Meeting | Gathering of people to discuss business | We have a team meeting every Monday morning. | None | general | 83
+Contract | Legal agreement between people or companies | Read the contract carefully before signing it. | None | general | 84
+Investment | Money put into something to make profit | Real estate can be a good investment. | None | general | 85
+Budget | Plan for spending money | Make a monthly budget to control your expenses. | None | general | 86
+Success | Achievement of desired goals | Hard work and dedication lead to success. | None | general | 87
+Important | Having great significance or value | It's important to study every day for better results. |  | general | 88
+Beautiful | Pleasing to look at; attractive | My granddaughter is very beautiful and attractive. | video/20231115_분당탄천_아린이.mp4 | general | 89
+Friendly | Kind and pleasant to others | The teacher was very friendly to all new students. |  | general | 90
+Helpful | Giving or ready to give help | My neighbor is always helpful when I need assistance. |  | general | 91
+Creative | Having the ability to make new things | She is very creative with her art projects. |  | general | 92
+Careful | Taking care to avoid danger or mistakes | Be careful when crossing the busy street. |  | general | 93
+Popular | Liked by many people | Pizza is a popular food choice among teenagers. |  | general | 94
+Modern | Relating to the present time | The modern technology makes our lives easier. |  | general | 95
+Simple | Easy to understand or do | This recipe is simple and quick to make. |  | general | 96
+Natural | Existing in nature, not made by humans | I prefer natural foods over processed ones. |  | general | 97
+Special | Better or more important than usual | Today is a special day for our family. |  | general | 98
+Perfect | Having no mistakes or faults | The weather is perfect for a picnic today. |  | general | 99
+Honest | Telling the truth; not lying | An honest person always tells the truth. |  | general | 100
+Generous | Willing to give more than necessary | My grandfather was generous with his time and money. |  | general | 101
+Patient | Able to wait calmly | Good teachers are patient with slow learners. |  | general | 102
+Confident | Feeling sure about your abilities | She felt confident about passing the exam. |  | general | 103
+Curious | Wanting to know or learn about things | Children are naturally curious about the world. |  | general | 104
+Organized | Arranged in a neat and logical way | Keep your desk organized for better productivity. |  | general | 105
+Relaxed | Free from tension and anxiety | I feel relaxed when I listen to music. |  | general | 106
+Successful | Achieving desired results | Hard work leads to successful outcomes. |  | general | 107
+SUWON city | one of the large industrial city where Samsung Electronics and other Samsung affilates are located | Suwon City has more than a million population |  | general | 108
+탄천 | 분당을 가로 지르는 아름다운 개천 | 분당 탄천 어느 비온날 다음 풍경 | media/20240726_분당탄천비온후.mp4 | general | 109
+서빙고 신동아 아파트 | 용산구 서빙고동 한강변에 있는 1100 가구의 대단위 아파트 지구 | 우리 가족은 신동아 아파트에 살아요 | media/서빙고신동아아파트조감도.jpg | general | 110
+탄천산책 | 아침마다 산천탄책을 하고 있어요 | 산책은 건강에 좋아요 | media/20240726_분당탄천비온후.mp4 | general | 111
+홍수 | 비가 많이 오는 것 | 홍수 수해 예방을 합시다 | media/20240726_분당탄천비온후.mp4 | general | 112
+감자 | 초여름에 나오는 전분이 풍부한 식용작물 | 오늘 저녁에는 감자 찌게를 먹어야곘다 | media/감자.jpg | general | 113
+고구마 | 조선시대 중기에 한국에 들어온 구황식물,  남미가 원산임 | 오늘 저녁에는 고구마를 구어 먹어야곘다 | media/고구마.jpg | general | 114
+Important | Having great significance or value | It's important to study every day for better results. |  | general | 115
+Beautiful | Pleasing to look at; attractive | My granddaughter is very beautiful and attractive. | video/20231115_분당탄천_아린이.mp4 | general | 116
+Friendly | Kind and pleasant to others | The teacher was very friendly to all new students. |  | general | 117
+Helpful | Giving or ready to give help | My neighbor is always helpful when I need assistance. |  | general | 118
+Creative | Having the ability to make new things | She is very creative with her art projects. |  | general | 119
+Careful | Taking care to avoid danger or mistakes | Be careful when crossing the busy street. |  | general | 120
+Popular | Liked by many people | Pizza is a popular food choice among teenagers. |  | general | 121
+Modern | Relating to the present time | The modern technology makes our lives easier. |  | general | 122
+Simple | Easy to understand or do | This recipe is simple and quick to make. |  | general | 123
+Natural | Existing in nature, not made by humans | I prefer natural foods over processed ones. |  | general | 124
+Special | Better or more important than usual | Today is a special day for our family. |  | general | 125
+Perfect | Having no mistakes or faults | The weather is perfect for a picnic today. |  | general | 126
+Honest | Telling the truth; not lying | An honest person always tells the truth. |  | general | 127
+Generous | Willing to give more than necessary | My grandfather was generous with his time and money. |  | general | 128
+Patient | Able to wait calmly | Good teachers are patient with slow learners. |  | general | 129
+Confident | Feeling sure about your abilities | She felt confident about passing the exam. |  | general | 130
+Curious | Wanting to know or learn about things | Children are naturally curious about the world. |  | general | 131
+Organized | Arranged in a neat and logical way | Keep your desk organized for better productivity. |  | general | 132
+Relaxed | Free from tension and anxiety | I feel relaxed when I listen to music. |  | general | 133
+Successful | Achieving desired results | Hard work leads to successful outcomes. |  | general | 134
+SUWON city | one of the large industrial city where Samsung Electronics and other Samsung affilates are located | Suwon City has more than a million population |  | general | 135
+탄천 | 분당을 가로 지르는 아름다운 개천 | 분당 탄천 어느 비온날 다음 풍경 | media/20240726_분당탄천비온후.mp4 | general | 136
+서빙고 신동아 아파트 | 용산구 서빙고동 한강변에 있는 1100 가구의 대단위 아파트 지구 | 우리 가족은 신동아 아파트에 살아요 | media/서빙고신동아아파트조감도.jpg | general | 137
+탄천산책 | 아침마다 산천탄책을 하고 있어요 | 산책은 건강에 좋아요 | media/20240726_분당탄천비온후.mp4 | general | 138
+홍수 | 비가 많이 오는 것 | 홍수 수해 예방을 합시다 | media/20240726_분당탄천비온후.mp4 | general | 139
+감자 | 초여름에 나오는 전분이 풍부한 식용작물 | 오늘 저녁에는 감자 찌게를 먹어야곘다 | media/감자.jpg | general | 140
+고구마 | 조선시대 중기에 한국에 들어온 구황식물,  남미가 원산임 | 오늘 저녁에는 고구마를 구어 먹어야곘다 | media/고구마.jpg | general | 141
+astronauts |  |  |  | general | 142
+초등학교 | elementary school in Korean | 그 당시 초등학교에는 학생들이 많았어요 | media/2000년대초등학교.jpeg | general | 143
+mountain | Elevated part on earth | Fuji mountain is located in the central area Japan | media/Fuji.jpg | general | 144
+Water | Clear liquid that falls as rain | Drink plenty of water to stay healthy. |  | science | 3
+Energy | Power used to make things work | Solar panels collect energy from the sun. |  | science | 4
+Nature | The physical world including plants and animals | Spending time in nature helps reduce stress. |  | science | 5
+Climate | The usual weather in a place | The climate here is warm and sunny most of the year. |  | science | 7
+Mountain | Very high area of land | We climbed the mountain to see the beautiful view. |  | science | 10
+River | Large stream of water flowing to the sea | The river flows through the center of our city. |  | science | 11
+Earth | The planet we live on | Earth is the only planet known to have life. |  | science | 12
+Space | The area beyond Earth where stars exist | Astronauts travel to space in rockets. |  | science | 13
+Science | Study of the natural world | Science helps us understand how things work. |  | science | 14
+Medicine | Treatment used to cure illness | Take your medicine three times a day. |  | science | 16
+Doctor | Person who treats sick people | Visit the doctor if you feel unwell. |  | science | 17
+Environment | The natural world around us | We must protect the environment for future generations. |  | science | 18
+Temperature | How hot or cold something is | The temperature today is perfect for swimming. |  | science | 19
+Experiment | Test done to learn something new | We did a science experiment in class today. |  | science | 20
+Water | Clear liquid that falls as rain | Drink plenty of water to stay healthy. |  | science | 23
+Energy | Power used to make things work | Solar panels collect energy from the sun. |  | science | 24
+Nature | The physical world including plants and animals | Spending time in nature helps reduce stress. |  | science | 25
+Climate | The usual weather in a place | The climate here is warm and sunny most of the year. |  | science | 27
+Mountain | Very high area of land | We climbed the mountain to see the beautiful view. |  | science | 30
+River | Large stream of water flowing to the sea | The river flows through the center of our city. |  | science | 31
+Earth | The planet we live on | Earth is the only planet known to have life. |  | science | 32
+Space | The area beyond Earth where stars exist | Astronauts travel to space in rockets. |  | science | 33
+Science | Study of the natural world | Science helps us understand how things work. |  | science | 34
+Medicine | Treatment used to cure illness | Take your medicine three times a day. |  | science | 36
+Doctor | Person who treats sick people | Visit the doctor if you feel unwell. |  | science | 37
+Environment | The natural world around us | We must protect the environment for future generations. |  | science | 38
+Temperature | How hot or cold something is | The temperature today is perfect for swimming. |  | science | 39
+Experiment | Test done to learn something new | We did a science experiment in class today. |  | science | 40
+History | Study of past events | History helps us understand how the world changed. |  | history | 1
+Past | Time before now | In the past, people traveled by horse and carriage. |  | history | 2
+Ancient | Very old, from long ago | Ancient Egypt had powerful kings called pharaohs. |  | history | 3
+War | Fighting between countries or groups | The war ended when both sides agreed to peace. |  | history | 4
+Peace | Time when there is no fighting | After years of conflict, peace finally came to the region. |  | history | 5
+King | Male ruler of a country | The king lived in a magnificent castle. |  | history | 6
+Queen | Female ruler of a country | The queen was loved by all her people. |  | history | 7
+Castle | Large strong building where rulers lived | The medieval castle still stands on the hill. |  | history | 8
+Battle | Fight between armies | The famous battle took place near the river. |  | history | 9
+Discovery | Finding something new | The discovery of America changed world history. |  | history | 10
+Explorer | Person who travels to unknown places | The brave explorer sailed across dangerous seas. |  | history | 11
+Culture | Way of life of a group of people | Ancient Greek culture influenced many other civilizations. |  | history | 12
+Art | Creative works like paintings and sculptures | Renaissance art is displayed in museums worldwide. |  | history | 13
+Religion | Belief in gods or spiritual ideas | Religion played an important role in ancient societies. |  | history | 14
+Government | Group of people who rule a country | The government makes laws for all citizens to follow. |  | history | 15
+Invention | Something created for the first time | The invention of the wheel changed transportation forever. |  | history | 16
+Revolution | Big change in how things are done | The industrial revolution changed how people worked. |  | history | 17
+Empire | Group of countries ruled by one power | The Roman Empire was one of the largest in history. |  | history | 18
+Tradition | Custom passed from older to younger people | Family traditions connect us to our ancestors. |  | history | 19
+Monument | Structure built to remember important events | The monument honors soldiers who died in the war. |  | history | 20
+History | Study of past events | History helps us understand how the world changed. |  | history | 21
+Past | Time before now | In the past, people traveled by horse and carriage. |  | history | 22
+Ancient | Very old, from long ago | Ancient Egypt had powerful kings called pharaohs. |  | history | 23
+War | Fighting between countries or groups | The war ended when both sides agreed to peace. |  | history | 24
+Peace | Time when there is no fighting | After years of conflict, peace finally came to the region. |  | history | 25
+King | Male ruler of a country | The king lived in a magnificent castle. |  | history | 26
+Queen | Female ruler of a country | The queen was loved by all her people. |  | history | 27
+Castle | Large strong building where rulers lived | The medieval castle still stands on the hill. |  | history | 28
+Battle | Fight between armies | The famous battle took place near the river. |  | history | 29
+Discovery | Finding something new | The discovery of America changed world history. |  | history | 30
+Explorer | Person who travels to unknown places | The brave explorer sailed across dangerous seas. |  | history | 31
+Culture | Way of life of a group of people | Ancient Greek culture influenced many other civilizations. |  | history | 32
+Art | Creative works like paintings and sculptures | Renaissance art is displayed in museums worldwide. |  | history | 33
+Religion | Belief in gods or spiritual ideas | Religion played an important role in ancient societies. |  | history | 34
+Government | Group of people who rule a country | The government makes laws for all citizens to follow. |  | history | 35
+Invention | Something created for the first time | The invention of the wheel changed transportation forever. |  | history | 36
+Revolution | Big change in how things are done | The industrial revolution changed how people worked. |  | history | 37
+Empire | Group of countries ruled by one power | The Roman Empire was one of the largest in history. |  | history | 38
+Tradition | Custom passed from older to younger people | Family traditions connect us to our ancestors. |  | history | 39
+Monument | Structure built to remember important events | The monument honors soldiers who died in the war. |  | history | 40
+Work | Activity done to earn money | I work at a local restaurant on weekends. |  | business | 1
+Job | Regular paid employment | She found a good job at the bank. |  | business | 2
+Money | Coins and notes used to buy things | Save your money for something special. |  | business | 3
+Business | Activity of buying and selling | My uncle owns a small business in town. |  | business | 4
+Company | Organization that sells goods or services | The company employs over 100 people. |  | business | 5
+Customer | Person who buys goods or services | Good customer service is very important. |  | business | 6
+Product | Something made to be sold | This product is very popular with young people. |  | business | 7
+Service | Work done to help customers | The hotel provides excellent room service. |  | business | 8
+Price | Amount of money something costs | The price of gas has increased this month. |  | business | 9
+Sale | Act of selling something | The store is having a big sale this weekend. |  | business | 10
+Profit | Money gained from business | The company made a good profit last year. |  | business | 11
+Market | Place where things are bought and sold | We buy fresh vegetables at the local market. |  | business | 12
+Office | Place where business work is done | My office is on the third floor of the building. |  | business | 13
+Manager | Person who controls a business or team | The manager held a meeting with all employees. |  | business | 14
+Employee | Person who works for a company | Every employee received a bonus this Christmas. |  | business | 15
+Meeting | Gathering of people to discuss business | We have a team meeting every Monday morning. |  | business | 16
+Contract | Legal agreement between people or companies | Read the contract carefully before signing it. |  | business | 17
+Investment | Money put into something to make profit | Real estate can be a good investment. |  | business | 18
+Budget | Plan for spending money | Make a monthly budget to control your expenses. |  | business | 19
+Success | Achievement of desired goals | Hard work and dedication lead to success. |  | business | 20
+Work | Activity done to earn money | I work at a local restaurant on weekends. |  | business | 21
+Job | Regular paid employment | She found a good job at the bank. |  | business | 22
+Money | Coins and notes used to buy things | Save your money for something special. |  | business | 23
+Business | Activity of buying and selling | My uncle owns a small business in town. |  | business | 24
+Company | Organization that sells goods or services | The company employs over 100 people. |  | business | 25
+Customer | Person who buys goods or services | Good customer service is very important. |  | business | 26
+Product | Something made to be sold | This product is very popular with young people. |  | business | 27
+Service | Work done to help customers | The hotel provides excellent room service. |  | business | 28
+Price | Amount of money something costs | The price of gas has increased this month. |  | business | 29
+Sale | Act of selling something | The store is having a big sale this weekend. |  | business | 30
+Profit | Money gained from business | The company made a good profit last year. |  | business | 31
+Market | Place where things are bought and sold | We buy fresh vegetables at the local market. |  | business | 32
+Office | Place where business work is done | My office is on the third floor of the building. |  | business | 33
+Manager | Person who controls a business or team | The manager held a meeting with all employees. |  | business | 34
+Employee | Person who works for a company | Every employee received a bonus this Christmas. |  | business | 35
+Meeting | Gathering of people to discuss business | We have a team meeting every Monday morning. |  | business | 36
+Contract | Legal agreement between people or companies | Read the contract carefully before signing it. |  | business | 37
+Investment | Money put into something to make profit | Real estate can be a good investment. |  | business | 38
+Budget | Plan for spending money | Make a monthly budget to control your expenses. |  | business | 39
+Success | Achievement of desired goals | Hard work and dedication lead to success. |  | business | 40
+Medicine | Treatment for illness | Take your medicine with water after meals. |  | health | 3
+Hospital | Place where sick people are treated | The new hospital has the latest medical equipment. |  | health | 4
+Exercise | Physical activity to stay healthy | Regular exercise helps keep your body strong. |  | health | 5
+Diet | Food and drink regularly consumed | A healthy diet includes lots of fruits and vegetables. |  | health | 6
+Nutrition | Process of getting food needed for health | Good nutrition is essential for growing children. |  | health | 7
+Fitness | Being physically healthy and strong | The gym helps people improve their fitness level. |  | health | 8
+Sleep | Natural rest when eyes are closed | Adults need about eight hours of sleep each night. |  | health | 9
+Stress | Feeling worried or pressured | Too much stress can harm your physical health. |  | health | 10
+Vitamins | Substances needed for good health | Fruits contain vitamins that boost your immune system. |  | health | 11
+Illness | Disease or period of being sick | Wash your hands regularly to prevent illness. |  | health | 12
+Recovery | Process of getting better after illness | Rest and proper care speed up recovery time. |  | health | 13
+Prevention | Stopping something bad from happening | Prevention is better than cure for most diseases. |  | health | 14
+Treatment | Medical care for illness or injury | Early treatment can prevent serious complications. |  | health | 15
+Symptoms | Signs that show someone is sick | Fever and headache are common cold symptoms. |  | health | 16
+Checkup | Medical examination to check health | Get a regular checkup to monitor your health. |  | health | 17
+Hygiene | Practices to maintain health and cleanliness | Good personal hygiene prevents many infections. |  | health | 18
+Mental | Related to the mind and emotions | Mental health is just as important as physical health. |  | health | 19
+Wellness | State of being healthy and happy | The wellness program focuses on total health improvement. |  | health | 20
+Medicine | Treatment for illness | Take your medicine with water after meals. |  | health | 23
+Hospital | Place where sick people are treated | The new hospital has the latest medical equipment. |  | health | 24
+Exercise | Physical activity to stay healthy | Regular exercise helps keep your body strong. |  | health | 25
+Diet | Food and drink regularly consumed | A healthy diet includes lots of fruits and vegetables. |  | health | 26
+Nutrition | Process of getting food needed for health | Good nutrition is essential for growing children. |  | health | 27
+Fitness | Being physically healthy and strong | The gym helps people improve their fitness level. |  | health | 28
+Sleep | Natural rest when eyes are closed | Adults need about eight hours of sleep each night. |  | health | 29
+Stress | Feeling worried or pressured | Too much stress can harm your physical health. |  | health | 30
+Vitamins | Substances needed for good health | Fruits contain vitamins that boost your immune system. |  | health | 31
+Illness | Disease or period of being sick | Wash your hands regularly to prevent illness. |  | health | 32
+Recovery | Process of getting better after illness | Rest and proper care speed up recovery time. |  | health | 33
+Prevention | Stopping something bad from happening | Prevention is better than cure for most diseases. |  | health | 34
+Treatment | Medical care for illness or injury | Early treatment can prevent serious complications. |  | health | 35
+Symptoms | Signs that show someone is sick | Fever and headache are common cold symptoms. |  | health | 36
+Checkup | Medical examination to check health | Get a regular checkup to monitor your health. |  | health | 37
+Hygiene | Practices to maintain health and cleanliness | Good personal hygiene prevents many infections. |  | health | 38
+Mental | Related to the mind and emotions | Mental health is just as important as physical health. |  | health | 39
+Wellness | State of being healthy and happy | The wellness program focuses on total health improvement. |  | health | 40
+Travel | Go from one place to another | Many people travel during summer vacation. | video/20240726_분당탄천비온후.mp4 | travel | 1
+New Zealand | Country in the southwestern Pacific Ocean | New Zealand is known for its stunning landscapes. | video/20240922_분당수서간도로새벽시간.mp4 | travel | 2
+Trip | Journey to a place and back | We're planning a trip to the mountains next weekend. |  | travel | 3
+Journey | Act of traveling from one place to another | The journey by train was comfortable and scenic. |  | travel | 4
+Vacation | Time spent away from work for rest | We had a wonderful vacation at the beach. |  | travel | 5
+Hotel | Building where travelers can stay | The hotel room had a beautiful view of the ocean. |  | travel | 6
+Airport | Place where airplanes take off and land | Arrive at the airport two hours before your flight. |  | travel | 7
+Flight | Journey by airplane | Our flight to Paris was delayed by two hours. |  | travel | 8
+Ticket | Paper showing you paid for travel | Keep your ticket safe until the end of your journey. |  | travel | 9
+Suitcase | Container for clothes when traveling | Pack your suitcase the night before traveling. |  | travel | 10
+Tourist | Person who visits places for pleasure | Many tourists visit this city every summer. |  | travel | 11
+Guide | Person who shows tourists around | The tour guide explained the history of the castle. |  | travel | 12
+Museum | Building displaying historical objects | The art museum has paintings from famous artists. |  | travel | 13
+Beach | Sandy area beside the sea | Children love playing in the sand at the beach. |  | travel | 14
+Mountain | Very high area of land | The view from the mountain top was breathtaking. |  | travel | 15
+City | Large town with many people | New York is a busy city that never sleeps. |  | travel | 16
+Country | Nation with its own government | France is a beautiful country to visit. |  | travel | 17
+Culture | Way of life of a group of people | Learning about local culture makes travel more interesting. |  | travel | 18
+Food | Things we eat | Try the local food when you visit new places. |  | travel | 19
+Language | Way people communicate | Learning basic phrases in the local language is helpful. |  | travel | 20
+Map | Drawing showing where places are | Use a map to find your way around the new city. |  | travel | 21
+KTX | Koran Rapid Train Express | I am taking KTX to travel to Pusan |  | travel | 22
+SUWON city | one of the large industrial city where Samsung Electronics and other Samsung affilates are located | Suwon City has more than a million population |  | travel | 23
+Travel | Go from one place to another | Many people travel during summer vacation. | video/20240726_분당탄천비온후.mp4 | travel | 24
+New Zealand | Country in the southwestern Pacific Ocean | New Zealand is known for its stunning landscapes. | video/20240922_분당수서간도로새벽시간.mp4 | travel | 25
+Trip | Journey to a place and back | We're planning a trip to the mountains next weekend. |  | travel | 26
+Journey | Act of traveling from one place to another | The journey by train was comfortable and scenic. |  | travel | 27
+Vacation | Time spent away from work for rest | We had a wonderful vacation at the beach. |  | travel | 28
+Hotel | Building where travelers can stay | The hotel room had a beautiful view of the ocean. |  | travel | 29
+Airport | Place where airplanes take off and land | Arrive at the airport two hours before your flight. |  | travel | 30
+Flight | Journey by airplane | Our flight to Paris was delayed by two hours. |  | travel | 31
+Ticket | Paper showing you paid for travel | Keep your ticket safe until the end of your journey. |  | travel | 32
+Suitcase | Container for clothes when traveling | Pack your suitcase the night before traveling. |  | travel | 33
+Tourist | Person who visits places for pleasure | Many tourists visit this city every summer. |  | travel | 34
+Guide | Person who shows tourists around | The tour guide explained the history of the castle. |  | travel | 35
+Museum | Building displaying historical objects | The art museum has paintings from famous artists. |  | travel | 36
+Beach | Sandy area beside the sea | Children love playing in the sand at the beach. |  | travel | 37
+Mountain | Very high area of land | The view from the mountain top was breathtaking. |  | travel | 38
+City | Large town with many people | New York is a busy city that never sleeps. |  | travel | 39
+Country | Nation with its own government | France is a beautiful country to visit. |  | travel | 40
+Culture | Way of life of a group of people | Learning about local culture makes travel more interesting. |  | travel | 41
+Food | Things we eat | Try the local food when you visit new places. |  | travel | 42
+Language | Way people communicate | Learning basic phrases in the local language is helpful. |  | travel | 43
+Map | Drawing showing where places are | Use a map to find your way around the new city. |  | travel | 44
+KTX | Koran Rapid Train Express | I am taking KTX to travel to Pusan |  | travel | 45
+SUWON city | one of the large industrial city where Samsung Electronics and other Samsung affilates are located | Suwon City has more than a million population |  | travel | 46

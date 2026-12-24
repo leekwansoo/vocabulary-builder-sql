@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vocabulary Builder</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #172338; background: #f3f6fa; }
+    body { margin: 0; font-size: 1.1rem; line-height: 1.5; }
+    header { background: #173a64; color: white; padding: 1.5rem; }
+    header h1 { margin: 0; font-size: 1.8rem; }
+    main { max-width: 1000px; margin: auto; padding: 1.5rem; }
+    .controls { display: flex; gap: 1rem; flex-wrap: nowrap; align-items: end; overflow-x: auto; }
+    .menu { display: flex; gap: .75rem; flex-wrap: nowrap; margin: 0 0 1rem; overflow-x: auto; }
+    .menu a { flex: 1 0 auto; padding: .45rem .75rem; border: 1px solid #14578f; border-radius: .35rem; background: #1769aa; color: white; text-align: center; text-decoration: none; white-space: nowrap; }
+    label { display: grid; gap: .3rem; font-weight: 600; }
+    input, select, button { font: inherit; padding: .55rem; border: 1px solid #8797aa; border-radius: .35rem; background: white; }
+    button { cursor: pointer; }
+    #words button { padding: .08rem .4rem; border-color: #14578f; background: #1769aa; color: white; font-size: .8em; line-height: 1.35; }
+    input { min-width: 15rem; }
+    .page { background: #e8eef5; border: 1px solid #c5d2e1; border-radius: .5rem; padding: 1rem; margin: 1rem 0; }
+    .page article:first-child { margin-top: 0; }
+    .page article:last-child { margin-bottom: 0; }
+    article { background: white; border: 1px solid #d5deea; border-radius: .5rem; padding: 1rem 1.25rem; margin: 1rem 0; }
+    article h2 { font-size: 1.4rem; margin: 0 0 .4rem; }
+    article p { margin: .4rem 0; }
+    .field-label { display: inline-block; padding: .08rem .4rem; border: 1px solid #1b6e1b; border-radius: .35rem; background: #228b22; color: white; font-size: .8em; line-height: 1.35; }
+    .card-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-bottom: .4rem; }
+    .card-heading h2, .card-heading p { margin: 0; }
+    article ul { margin: .3rem 0; }
+    img, video { display: block; max-width: 100%; max-height: 24rem; margin-top: .75rem; }
+    audio { display: block; max-width: 100%; margin-top: .75rem; }
+    .error { color: #a51d24; }
+    a { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header><h1>Vocabulary Builder</h1></header>
+  <main>
+    <nav class="menu" aria-label="Main menu">
+      <a href="/add_word">Add a word</a>
+      <a href="/mail_handler">Vocabulary mailer</a>
+      <a href="/subscriber_handler">Subscribers</a>
+      <a href="/trigger">Vocabulary trigger</a>
+    </nav>
+    <div class="controls">
+      <label for="level"><span class="field-label">Learning level</span>
+        <select id="level">
+          <option value="1">Level 1: Basic</option>
+          <option value="2">Level 2: Intermediate</option>
+          <option value="3">Level 3: Advanced</option>
+          <option value="learned">Learned words</option>
+          <option value="mailed">Mailed words</option>
+        </select>
+      </label>
+      <label for="search"><span class="field-label">Search word</span>
+        <input id="search" type="search" autocomplete="off">
+      </label>
+      <label for="category"><span class="field-label">Category</span>
+        <select id="category">
+          <option value="">All categories</option>
+        </select>
+      </label>
+      <label for="sort"><span class="field-label">Sort by</span>
+        <select id="sort">
+          <option value="original">Original order</option>
+          <option value="alphabetical">Alphabetical</option>
+          <option value="category">Category</option>
+        </select>
+      </label>
+      <label for="speed"><span class="field-label">Phrase speed</span>
+        <select id="speed">
+          <option value="1">Normal (100%)</option>
+          <option value="0.9">Slower (90%)</option>
+          <option value="0.8">Slowest (80%)</option>
+        </select>
+      </label>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="words" aria-label="Vocabulary words"></section>
+  </main>
+  <script>
+    const level = document.getElementById("level");
+    const search = document.getElementById("search");
+    const category = document.getElementById("category");
+    const sort = document.getElementById("sort");
+    const speed = document.getElementById("speed");
+    const status = document.getElementById("status");
+    const wordsContainer = document.getElementById("words");
+    let words = [];
+    let requestId = 0;
+
+    function addSpeechAudio(parent, text, audioType) {
+      if (typeof text !== "string" || !text.trim()) return;
+      const audioTypeLabel = audioType[0].toUpperCase() + audioType.slice(1);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = `Play ${audioType}`;
+      const message = document.createElement("p");
+      message.className = "error";
+      message.setAttribute("role", "status");
+      button.addEventListener("click", () => {
+        message.textContent = "";
+        if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+          message.textContent = `${audioTypeLabel} audio is not supported by this browser.`;
+          return;
+        }
+        const koreanText = /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]/.test(text);
+        const language = koreanText ? "ko" : "en";
+        const voices = window.speechSynthesis.getVoices().filter(
+          voice => new RegExp(`^${language}(?:-|$)`, "i").test(voice.lang) &&
+            (koreanText || voice.localService)
+        );
+        if (!voices.length) {
+          const languageName = koreanText ? "Korean" : "English";
+          const voiceRequirement = koreanText ? "voice" : "local English voice";
+          message.textContent = `No ${voiceRequirement} is available for ${audioType} audio.`;
+          return;
+        }
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.voice = voices.find(voice => new RegExp(`^${language}-`, "i").test(voice.lang)) || voices[0];
+        utterance.lang = utterance.voice.lang;
+        utterance.rate = Number(speed.value);
+        utterance.onerror = event => {
+          if (event.error !== "interrupted" && event.error !== "canceled") {
+            message.textContent = `Could not play ${audioType} audio.`;
+          }
+        };
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(utterance);
+      });
+      parent.append(button, message);
+    }
+
+    function addWordAudio(heading, word) {
+      addSpeechAudio(heading, word, "word");
+    }
+
+    function addPhraseAudio(card, phrase) {
+      addSpeechAudio(card, phrase, "phrase");
+    }
+
+    function entryCategory(entry) {
+      return typeof entry.category === "string" ? entry.category.trim() : "";
+    }
+
+    function updateCategories() {
+      category.replaceChildren(new Option("All categories", ""));
+      const categories = [...new Set(words.map(entryCategory).filter(Boolean))]
+        .sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
+      for (const name of categories) {
+        category.add(new Option(name, `category:${name}`));
+      }
+      if (words.some(entry => !entryCategory(entry))) {
+        category.add(new Option("Uncategorized", "uncategorized"));
+      }
+    }
+
+    function render() {
+      const query = search.value.trim().toLowerCase();
+      const filtered = words.filter(entry => {
+        const name = entryCategory(entry);
+        const matchesCategory = !category.value ||
+          (category.value === "uncategorized" ? !name : category.value === `category:${name}`);
+        return matchesCategory && String(entry.word || "").toLowerCase().includes(query);
+      });
+      if (sort.value !== "original") {
+        filtered.sort((a, b) => {
+          if (sort.value === "category") {
+            const aCategory = entryCategory(a);
+            const bCategory = entryCategory(b);
+            if (!aCategory || !bCategory) {
+              if (aCategory !== bCategory) return aCategory ? -1 : 1;
+            } else {
+              const comparison = aCategory.localeCompare(bCategory, undefined, { sensitivity: "base" }) ||
+                aCategory.localeCompare(bCategory);
+              if (comparison) return comparison;
+            }
+          }
+          return String(a.word || "").localeCompare(String(b.word || ""), undefined, { sensitivity: "base" });
+        });
+      }
+      status.className = "";
+      status.textContent = `Showing ${filtered.length} of ${words.length} words`;
+      wordsContainer.replaceChildren();
+      const fragment = document.createDocumentFragment();
+      for (const [index, entry] of filtered.entries()) {
+        const page = document.createElement("section");
+        page.className = "page";
+        page.setAttribute("aria-label", `Page ${index + 1}`);
+        fragment.append(page);
+        const template = document.createElement("template");
+        template.innerHTML = entry.widgetHtml;
+        const card = template.content.firstElementChild;
+        addWordAudio(card.querySelector('[data-widget-audio="word"]'), entry.word);
+        const phraseAudio = card.querySelector('[data-widget-audio="phrase"]');
+        if (phraseAudio) addPhraseAudio(phraseAudio, entry.phrase);
+        const edit = card.querySelector("[data-widget-edit]");
+        if (edit) {
+          edit.addEventListener("click", () => {
+            const { widgetHtml, ...word } = entry;
+            sessionStorage.setItem("editWord", JSON.stringify({ ...word, original_level: Number(level.value) }));
+            window.location.href = "/add_word?edit=1";
+          });
+        }
+        page.append(card);
+      }
+      wordsContainer.append(fragment);
+    }
+
+    async function loadWords() {
+      const currentRequest = ++requestId;
+      words = [];
+      updateCategories();
+      wordsContainer.replaceChildren();
+      status.className = "";
+      status.textContent = "Loading words…";
+      try {
+        const response = await fetch(`/api/word-widgets/${encodeURIComponent(level.value)}`);
+        if (!response.ok) throw new Error(`Request failed (${response.status})`);
+        const data = await response.json();
+        if (!Array.isArray(data.words)) throw new Error("Invalid vocabulary response");
+        if (currentRequest !== requestId) return;
+        if (!data.words.every(item => item && item.entry && typeof item.html === "string")) {
+          throw new Error("Invalid vocabulary card data");
+        }
+        words = data.words.map(item => ({ ...item.entry, widgetHtml: item.html }));
+        updateCategories();
+        render();
+      } catch (error) {
+        if (currentRequest !== requestId) return;
+        status.className = "error";
+        status.textContent = `Could not load vocabulary: ${error.message}`;
+      }
+    }
+
+    level.addEventListener("change", loadWords);
+    search.addEventListener("input", render);
+    category.addEventListener("change", render);
+    sort.addEventListener("change", render);
+    loadWords();
+  </script>
+</body>
+</html>

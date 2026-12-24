@@ -1,0 +1,13 @@
+# Core Framework
+fastapi
+uvicorn
+python-multipart
+streamlit
+# Text-to-Speech Engine
+pyttsx3
+# Alternative TTS engines (fallback options)
+#   pywin32
+gtts  # Google Text-to-Speech (requires internet)
+requests  # Required for gtts
+# playsound>=1.3.0  # Simple audio playback (cross-platform) - commented out due to build issues
+python-dotenv
